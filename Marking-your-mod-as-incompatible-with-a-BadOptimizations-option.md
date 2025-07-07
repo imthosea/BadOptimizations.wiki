@@ -7,7 +7,8 @@ These incompatibilities are built-in:
 - `enable_entity_flag_caching` -> incompatible with `biomeswevegone` and `performant`
 - `enable_remove_redundant_fov_calculations` -> incompatible with `camera_lock_on`
 
-If you have any of those mods installed, those options will automatically be disabled (your config will remain the same).
+If you have any of those mods installed, those options will automatically be disabled (your config will remain the same).  
+If you need to, you can ignore all incompatibilities by setting `ignore_mod_incompatibilities` to `true` in your badoptimizations config.
 
 BadOptimizations 2.3.0 adds a way for other mods to mark themselves as incompatible with specific options.
 <details open>
@@ -43,4 +44,4 @@ options = [
 
 </details>
 
-You can a list of options [here](https://github.com/imthosea/BadOptimizations/blob/1.21/common/src/main/resources/bo-config-template.txt) and which mixins they correspond to [here](https://github.com/imthosea/BadOptimizations/blob/1.21/common/src/main/java/me/thosea/badoptimizations/mixin/BOMixinPlugin.java).
+You can a list of options [here](https://github.com/imthosea/BadOptimizations/blob/1.21/common/src/main/resources/bo-config-template.txt) and which mixins they correspond to [here](https://github.com/imthosea/BadOptimizations/blob/1.21/common/src/main/java/me/thosea/badoptimizations/mixin/BOMixinPlugin.java).  
