@@ -50,4 +50,6 @@ If done correctly, you should see this in your logs:
 [main/INFO] [BadOptimizations/]: Disabling enable_remove_redundant_fov_calculations because mod "mymod" marks itself as incompatible with it (external)
 ```
 
+If your mod is incompatible with either lightmap or sky color caching, consider [adding a hook](https://github.com/imthosea/BadOptimizations/wiki/Adding-lightmap-skycolor-caching-hooks) instead of an incompatibility.
+
 You can a list of options [here](https://github.com/imthosea/BadOptimizations/blob/1.21/common/src/main/resources/bo-config-template.txt) and which mixins they correspond to [here](https://github.com/imthosea/BadOptimizations/blob/1.21/common/src/main/java/me/thosea/badoptimizations/mixin/BOMixinPlugin.java).  
