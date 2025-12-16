@@ -17,7 +17,8 @@ public class BadOptimizationsHook implements BooleanSupplier {
 }
 ```
 
-Next, decide what type of hook this is. `lightmap` hooks will be called for the lightmap, `skycolor` hooks will be called for the sky color and `common` hooks will be called for both the lightmap and sky color.
+Next, decide what type of hook this is. `lightmap` hooks will be called for the lightmap, `skycolor` hooks will be called for the sky color and `common` hooks will be called for both the lightmap and sky color.  
+(Note: `skycolor` has no effect in Minecraft 1.21.11+ because the optimization isn't present in those versions)
 
 <details open>
 <summary>fabric.mod.json</summary>
