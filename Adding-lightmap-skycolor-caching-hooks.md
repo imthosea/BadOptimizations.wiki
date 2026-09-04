@@ -58,4 +58,7 @@ If done correctly, you should see this in your logs:
 [main/INFO] [BadOptimizations/]: Mod {} added a {type} caching hook: {class}
 ```
 
+> [!WARNING]
+> Don't make a caching hook that always does `return true`. Otherwise, there's no purpose over just [marking your mod as incompatible](https://github.com/imthosea/BadOptimizations/wiki/Marking-your-mod-as-incompatible-with-a-BadOptimizations-option).
+
 Users can choose to ignore hooks by enabling `ignore_mod_cache_hooks` in their config.
