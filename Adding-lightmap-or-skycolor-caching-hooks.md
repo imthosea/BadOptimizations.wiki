@@ -40,7 +40,7 @@ At the end of your `fabric.mod.json`, add a `custom` section. In that section, a
 </details>
 
 <details open>
-<summary>(neoforge.)mods.toml</summary>
+<summary>(neo)forge.mods.toml</summary>
 
 At the end of your `mods.toml` or `neoforge.mods.toml` file, add a `badoptimizations:cache_hooks` section. In that section, add a `common`, `lightmap`, and/or `skycolor` entry that points to the hook class.
 ```toml
@@ -59,6 +59,6 @@ If done correctly, you should see this in your logs:
 ```
 
 > [!WARNING]
-> Don't make a caching hook that always does returns  true. Otherwise, there's no purpose over just [marking your mod as incompatible](https://github.com/imthosea/BadOptimizations/wiki/Marking-your-mod-as-incompatible-with-a-BadOptimizations-option).
+> Don't make a caching hook that always returns true. Otherwise, there's no purpose over just [marking your mod as incompatible](https://github.com/imthosea/BadOptimizations/wiki/Marking-your-mod-as-incompatible-with-a-BadOptimizations-option).
 
 Users can choose to ignore hooks by enabling `ignore_mod_cache_hooks` in their config.
