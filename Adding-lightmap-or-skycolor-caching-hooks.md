@@ -12,7 +12,7 @@ public class BadOptimizationsHook implements BooleanSupplier {
   // If it returns true, the lightmap/skycolor will update immediately
   @Override
   public boolean getAsBoolean() {
-    return something;
+    return ...;
   }
 }
 ```
