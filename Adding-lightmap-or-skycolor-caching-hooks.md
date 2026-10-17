@@ -12,12 +12,26 @@ public class BadOptimizationsHook implements BooleanSupplier {
   // If it returns true, the lightmap/skycolor will update immediately
   @Override
   public boolean getAsBoolean() {
-    return isChangingGamma;
+    return something;
   }
 }
 ```
 
-Next, decide what type of hook this is. `lightmap` hooks will be called for the lightmap, `skycolor` hooks will be called for the sky color and `common` hooks will be called for both the lightmap and sky color.  
+For example, a fullbright mod might write something like this:
+```java
+static boolean didChangeFullbright;
+@Override
+public boolean getAsBoolean() {
+  if(didChangeFullbright) {
+    didChangeFullbright = false;
+    return true;
+  }
+  return false;
+}
+```
+Then when the user toggles fullbright, it'd change `didChangeFullbright` to true.
+
+Now decide what type of hook this is. `lightmap` hooks will be called for the lightmap, `skycolor` hooks will be called for the sky color and `common` hooks will be called for both the lightmap and sky color.  
 (Note: `skycolor` has no effect in Minecraft 1.21.11+ because the optimization isn't present in those versions)
 
 <details open>
