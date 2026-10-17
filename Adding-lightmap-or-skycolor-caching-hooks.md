@@ -29,7 +29,7 @@ public boolean getAsBoolean() {
   return false;
 }
 ```
-Then when the user toggles fullbright, it'd change `didChangeFullbright` to true.
+Then when the user toggles fullbright, it'd change `didChangeFullbright` to true from somewhere else.
 
 Now decide what type of hook this is. `lightmap` hooks will be called for the lightmap, `skycolor` hooks will be called for the sky color and `common` hooks will be called for both the lightmap and sky color.  
 (Note: `skycolor` has no effect in Minecraft 1.21.11+ because the optimization isn't present in those versions)
