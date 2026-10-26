@@ -54,7 +54,7 @@ At the end of your `fabric.mod.json`, add a `custom` section. In that section, a
 </details>
 
 <details open>
-<summary>(neo)forge.mods.toml</summary>
+<summary>(neoforge.)mods.toml</summary>
 
 At the end of your `mods.toml` or `neoforge.mods.toml` file, add a `badoptimizations:cache_hooks` section. In that section, add a `common`, `lightmap`, and/or `skycolor` entry that points to the hook class.
 ```toml
