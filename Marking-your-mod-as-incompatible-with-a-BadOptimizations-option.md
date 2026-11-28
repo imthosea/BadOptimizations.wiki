@@ -52,4 +52,4 @@ If done correctly, you should see this in your logs:
 
 If your mod is incompatible with either lightmap or sky color caching, consider [adding a hook](https://github.com/imthosea/BadOptimizations/wiki/Adding-lightmap-or-skycolor-caching-hooks) instead of an incompatibility.
 
-You can a list of options [here](https://github.com/imthosea/BadOptimizations/blob/1.21/common/src/main/resources/bo-config-template.txt) and which mixins they correspond to [here](https://github.com/imthosea/BadOptimizations/blob/1.21/common/src/main/java/me/thosea/badoptimizations/mixin/BOMixinPlugin.java).  
+You can a list of options [here](https://github.com/imthosea/BadOptimizations/blob/main/versionCommon/resources/bo-config-template.txt) and which mixins they correspond to [here](https://github.com/imthosea/BadOptimizations/blob/src/1.20.6-1.12.8/commonSrc/me/thosea/badoptimizations/mixin/BOMixinPlugin.java).  
